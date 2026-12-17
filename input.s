@@ -1,12 +1,12 @@
 .intel_syntax noprefix
 
-mov rdx, 5		# number of characters
+mov rdx, 128		# number of characters
 mov rsi, rsp		# to buffer
 mov rdi, 0		# from stdin
 mov rax, 0		# read
 syscall
 
-mov rdx, 5		# number of characters
+mov rdx, rax		# number of characters read
 mov rsi, rsp		# from buffer
 mov rdi, 1		# to stdout
 mov rax, 1		# write
